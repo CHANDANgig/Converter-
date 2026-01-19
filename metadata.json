@@ -1,0 +1,5 @@
+{
+  "name": "CONVERTER App",
+  "description": "A web application that converts YouTube and Instagram video links to MP3 download links using a simulated conversion process with the Gemini API.",
+  "requestFramePermissions": []
+}
